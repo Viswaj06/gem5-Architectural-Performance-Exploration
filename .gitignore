@@ -1,0 +1,40 @@
+# Compiled binaries and object files
+*.o
+*.out
+*.elf
+workloads/**/a.out
+workloads/**/mem
+workloads/**/mem_sequential
+workloads/**/cache_test
+workloads/**/branch
+workloads/**/compute
+
+# gem5 build & source artifacts (never commit gem5 tree or build/)
+build/
+gem5_env/
+m5out/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Credentials, keys, and tokens
+*.pem
+*.key
+*.token
+tokens
+.env
+.env.*
